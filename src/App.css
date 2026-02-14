@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #4e73df, #1cc88a);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.App {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  text-align: center;
+}
+
+.App h1 {
+  margin: 0;
+  color: #333;
+}
+
+.MuiButton-contained {
+  background-color: #4e73df !important;
+  font-weight: 600;
+  padding: 10px 0;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.MuiButton-contained:hover {
+  background-color: #2e59d9 !important;
+  transform: translateY(-2px);
+}
+
+.MuiInputBase-root {
+  border-radius: 8px;
+}
